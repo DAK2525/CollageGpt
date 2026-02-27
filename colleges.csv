@@ -1,0 +1,169 @@
+college,course,cutoff_rank,fees,location,gender,category
+IIT Delhi,CSE,2000,250000,Delhi,co-ed,oc
+NIT Trichy,CSE,8000,180000,Tamil Nadu,co-ed,oc
+IIIT Hyderabad,CSE,4000,300000,Telangana,co-ed,sc
+VIT Vellore,CSE,25000,200000,Tamil Nadu,co-ed,bc
+SRM University,CSE,40000,220000,Tamil Nadu,women,sc
+MIT Manipal,CSE,15000,350000,Karnataka,co-ed,oc
+BMS College,CSE,18000,200000,Karnataka,co-ed,st
+RV College,CSE,12000,250000,Karnataka,co-ed,sc
+SSN College,CSE,30000,175000,Tamil Nadu,co-ed,bc
+Amity University,CSE,50000,300000,UP,women,oc
+KLU univercity,CSE,10000,350000,Andhra Pradesh,co-ed,oc
+DRK University,CSE,80000,100000,Telangana,co-ed,obc
+Jawaharlal Nehru University (JNU),CSE,3000,200000,Delhi,co-ed,sc
+IIM Ahmedhabad,CSE,4000,250000,Gujarat,women,sc
+NLSIU Bangalore,CSE, 5000,120000,Karnataka,co-ed,oc
+IIT Bombay,CSE,1000,400000,Maharasthra,women,bc
+BITS PILANI,CSE,1500,350000,Rajesthan,co-ed,oc
+IIT Madras,CSE,1000,300000,Tamil Nadu,co-ed,obc
+Osmania University,CSE,4000,150000,Telangana,co-ed,bc
+IIT Kanpur,CSE,1000,350000,Uttar Pradesh,women,obc
+IIT Kharagpurz,CSE,2000,400000,West Bengal,co-ed,sc
+AIIMS Delhi,CSE,2500,350000,Delhi,co-ed,sc
+ICT Mumbai,CSE,3500,200000,Maharastra,co-ed,obc
+Vellore Institute Of Technology(VIT),CSE,5000,250000,Tamil Nadu,co-ed,oc
+IIT Delhi,CSD,2000,250000,Delhi,co-ed,oc
+NIT Trichy,CSD,8000,180000,Tamil Nadu,co-ed,oc
+IIIT Hyderabad,CSD,4000,300000,Telangana,co-ed,sc
+VIT Vellore,CSD,25000,200000,Tamil Nadu,co-ed,bc
+SRM University,CSD,40000,220000,Tamil Nadu,women,sc
+MIT Manipal,CSD,15000,350000,Karnataka,co-ed,oc
+BMS College,CSD,18000,200000,Karnataka,co-ed,st
+RV College,CSD,12000,250000,Karnataka,co-ed,sc
+SSN College,CSD,30000,175000,Tamil Nadu,co-ed,bc
+Amity University,CSD,50000,300000,UP,women,oc
+KLU univercity,CSD,10000,350000,Andhra Pradesh,co-ed,oc
+DRK University,CSD,80000,100000,Telangana,co-ed,obc
+Jawaharlal Nehru University (JNU),CSD,3000,200000,Delhi,co-ed,sc
+IIM Ahmedhabad,CSD,4000,250000,Gujarat,women,sc
+NLSIU Bangalore,CSD, 5000,120000,Karnataka,co-ed,oc
+IIT Bombay,CSD,1000,400000,Maharasthra,women,bc
+BITS PILANI,CSD,1500,350000,Rajesthan,co-ed,oc
+IIT Madras,CSD,1000,300000,Tamil Nadu,co-ed,obc
+Osmania University,CSD,4000,150000,Telangana,co-ed,bc
+IIT Kanpur,CSD,1000,350000,Uttar Pradesh,women,obc
+IIT Kharagpurz,CSD,2000,400000,West Bengal,co-ed,sc
+AIIMS Delhi,CSD,2500,350000,Delhi,co-ed,sc
+ICT Mumbai,CSD,3500,200000,Maharastra,co-ed,obc
+Vellore Institute Of Technology(VIT),CSD,5000,250000,Tamil Nadu,co-ed,oc
+IIT Delhi,EEE,2000,250000,Delhi,co-ed,oc
+NIT Trichy,EEE,8000,180000,Tamil Nadu,co-ed,oc
+IIIT Hyderabad,EEE,4000,300000,Telangana,co-ed,sc
+VIT Vellore,EEE,25000,200000,Tamil Nadu,co-ed,bc
+SRM University,EEE,40000,220000,Tamil Nadu,women,sc
+MIT Manipal,EEE,15000,350000,Karnataka,co-ed,oc
+BMS College,EEE,18000,200000,Karnataka,co-ed,st
+RV College,EEE,12000,250000,Karnataka,co-ed,sc
+SSN College,EEE,30000,175000,Tamil Nadu,co-ed,bc
+Amity University,EEE,50000,300000,UP,women,oc
+KLU univercity,EEE,10000,350000,Andhra Pradesh,co-ed,oc
+DRK University,EEE,80000,100000,Telangana,co-ed,obc
+Jawaharlal Nehru University (JNU),EEE,3000,200000,Delhi,co-ed,sc
+IIM Ahmedhabad,EEE,4000,250000,Gujarat,women,sc
+NLSIU Bangalore,EEE, 5000,120000,Karnataka,co-ed,oc
+IIT Bombay,EEE,1000,400000,Maharasthra,women,bc
+BITS PILANI,EEE,1500,350000,Rajesthan,co-ed,oc
+IIT Madras,EEE,1000,300000,Tamil Nadu,co-ed,obc
+Osmania University,EEE,4000,150000,Telangana,co-ed,bc
+IIT Kanpur,EEE,1000,350000,Uttar Pradesh,women,obc
+IIT Kharagpurz,EEE,2000,400000,West Bengal,co-ed,sc
+AIIMS Delhi,EEE,2500,350000,Delhi,co-ed,sc
+ICT Mumbai,EEE,3500,200000,Maharastra,co-ed,obc
+Vellore Institute Of Technology(VIT),EEE,5000,250000,Tamil Nadu,co-ed,oc
+IIT Delhi,CSC,2000,250000,Delhi,co-ed,oc
+NIT Trichy,CSC,8000,180000,Tamil Nadu,co-ed,oc
+IIIT Hyderabad,CSC,4000,300000,Telangana,co-ed,sc
+VIT Vellore,CSC,25000,200000,Tamil Nadu,co-ed,bc
+SRM University,CSC,40000,220000,Tamil Nadu,women,sc
+MIT Manipal,CSC,15000,350000,Karnataka,co-ed,oc
+BMS College,CSC,18000,200000,Karnataka,co-ed,st
+RV College,CSC,12000,250000,Karnataka,co-ed,sc
+SSN College,CSC,30000,175000,Tamil Nadu,co-ed,bc
+Amity University,CSC,50000,300000,UP,women,oc
+KLU univercity,CSC,10000,350000,Andhra Pradesh,co-ed,oc
+DRK University,CSC,80000,100000,Telangana,co-ed,obc
+Jawaharlal Nehru University (JNU),CSC,3000,200000,Delhi,co-ed,sc
+IIM Ahmedhabad,CSC,4000,250000,Gujarat,women,sc
+NLSIU Bangalore,CSC, 5000,120000,Karnataka,co-ed,oc
+IIT Bombay,CSC,1000,400000,Maharasthra,women,bc
+BITS PILANI,CSC,1500,350000,Rajesthan,co-ed,oc
+IIT Madras,CSC,1000,300000,Tamil Nadu,co-ed,obc
+Osmania University,CSC,4000,150000,Telangana,co-ed,bc
+IIT Kanpur,CSC,1000,350000,Uttar Pradesh,women,obc
+IIT Kharagpurz,CSC,2000,400000,West Bengal,co-ed,sc
+AIIMS Delhi,CSC,2500,350000,Delhi,co-ed,sc
+ICT Mumbai,CSC,3500,200000,Maharastra,co-ed,obc
+Vellore Institute Of Technology(VIT),CSC,5000,250000,Tamil Nadu,co-ed,oc
+IIT Delhi,CSM,2000,250000,Delhi,co-ed,oc
+NIT Trichy,CSM,8000,180000,Tamil Nadu,co-ed,oc
+IIIT Hyderabad,CSM,4000,300000,Telangana,co-ed,sc
+VIT Vellore,CSM,25000,200000,Tamil Nadu,co-ed,bc
+SRM University,CSM,40000,220000,Tamil Nadu,women,sc
+MIT Manipal,CSM,15000,350000,Karnataka,co-ed,oc
+BMS College,CSM,18000,200000,Karnataka,co-ed,st
+RV College,CSM,12000,250000,Karnataka,co-ed,sc
+SSN College,CSM,30000,175000,Tamil Nadu,co-ed,bc
+Amity University,CSM,50000,300000,UP,women,oc
+KLU univercity,CSM,10000,350000,Andhra Pradesh,co-ed,oc
+DRK University,CSM,80000,100000,Telangana,co-ed,obc
+Jawaharlal Nehru University (JNU),CSM,3000,200000,Delhi,co-ed,sc
+IIM Ahmedhabad,CSM,4000,250000,Gujarat,women,sc
+NLSIU Bangalore,CSM, 5000,120000,Karnataka,co-ed,oc
+IIT Bombay,CSM,1000,400000,Maharasthra,women,bc
+BITS PILANI,CSM,1500,350000,Rajesthan,co-ed,oc
+IIT Madras,CSM,1000,300000,Tamil Nadu,co-ed,obc
+Osmania University,CSM,4000,150000,Telangana,co-ed,bc
+IIT Kanpur,CSM,1000,350000,Uttar Pradesh,women,obc
+IIT Kharagpurz,CSM,2000,400000,West Bengal,co-ed,sc
+AIIMS Delhi,CSM,2500,350000,Delhi,co-ed,sc
+ICT Mumbai,CSM,3500,200000,Maharastra,co-ed,obc
+Vellore Institute Of Technology(VIT),CSM,5000,250000,Tamil Nadu,co-ed,oc
+IIT Delhi,ECE,2000,250000,Delhi,co-ed,oc
+NIT Trichy,ECE,8000,180000,Tamil Nadu,co-ed,oc
+IIIT Hyderabad,ECE,4000,300000,Telangana,co-ed,sc
+VIT Vellore,ECE,25000,200000,Tamil Nadu,co-ed,bc
+SRM University,ECE,40000,220000,Tamil Nadu,women,sc
+MIT Manipal,ECE,15000,350000,Karnataka,co-ed,oc
+BMS College,ECE,18000,200000,Karnataka,co-ed,st
+RV College,ECE,12000,250000,Karnataka,co-ed,sc
+SSN College,ECE,30000,175000,Tamil Nadu,co-ed,bc
+Amity University,ECE,50000,300000,UP,women,oc
+KLU univercity,ECE,10000,350000,Andhra Pradesh,co-ed,oc
+DRK University,ECE,80000,100000,Telangana,co-ed,obc
+Jawaharlal Nehru University (JNU),ECE,3000,200000,Delhi,co-ed,sc
+IIM Ahmedhabad,ECE,4000,250000,Gujarat,women,sc
+NLSIU Bangalore,ECE, 5000,120000,Karnataka,co-ed,oc
+IIT Bombay,ECE,1000,400000,Maharasthra,women,bc
+BITS PILANI,ECE,1500,350000,Rajesthan,co-ed,oc
+IIT Madras,ECE,1000,300000,Tamil Nadu,co-ed,obc
+Osmania University,ECE,4000,150000,Telangana,co-ed,bc
+IIT Kanpur,ECE,1000,350000,Uttar Pradesh,women,obc
+IIT Kharagpurz,ECE,2000,400000,West Bengal,co-ed,sc
+AIIMS Delhi,ECE,2500,350000,Delhi,co-ed,sc
+ICT Mumbai,ECE,3500,200000,Maharastra,co-ed,obc
+Vellore Institute Of Technology(VIT),ECE,5000,250000,Tamil Nadu,co-ed,oc
+IIT Delhi,,2000,250000,Delhi,co-ed,oc
+NIT Trichy,MECH,8000,180000,Tamil Nadu,co-ed,oc
+IIIT Hyderabad,MECH,4000,300000,Telangana,co-ed,sc
+VIT Vellore,MECH,25000,200000,Tamil Nadu,co-ed,bc
+SRM University,MECH,40000,220000,Tamil Nadu,women,sc
+MIT Manipal,MECH,15000,350000,Karnataka,co-ed,oc
+BMS College,MECH,18000,200000,Karnataka,co-ed,st
+RV College,MECH,12000,250000,Karnataka,co-ed,sc
+SSN College,MECH,30000,175000,Tamil Nadu,co-ed,bc
+Amity University,MECH,50000,300000,UP,women,oc
+KLU univercity,MECH,10000,350000,Andhra Pradesh,co-ed,oc
+DRK University,MECH,80000,100000,Telangana,co-ed,obc
+Jawaharlal Nehru University (JNU),MECH,3000,200000,Delhi,co-ed,sc
+IIM Ahmedhabad,MECH,4000,250000,Gujarat,women,sc
+NLSIU Bangalore,MECH, 5000,120000,Karnataka,co-ed,oc
+IIT Bombay,MECH,1000,400000,Maharasthra,women,bc
+BITS PILANI,MECH,1500,350000,Rajesthan,co-ed,oc
+IIT Madras,MECH,1000,300000,Tamil Nadu,co-ed,obc
+Osmania University,MECH,4000,150000,Telangana,co-ed,bc
+IIT Kanpur,MECH,1000,350000,Uttar Pradesh,women,obc
+IIT Kharagpurz,MECH,2000,400000,West Bengal,co-ed,sc
+AIIMS Delhi,MECH,2500,350000,Delhi,co-ed,sc
+ICT Mumbai,MECH,3500,200000,Maharastra,co-ed,obc
+Vellore Institute Of Technology(VIT),MECH,5000,250000,Tamil Nadu,co-ed,oc
